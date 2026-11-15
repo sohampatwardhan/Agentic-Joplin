@@ -1,5 +1,7 @@
 # Agentic Joplin plugin (Claude Code + Codex)
 
+[![skills.sh](https://skills.sh/b/sohampatwardhan/agentic-joplin)](https://skills.sh/sohampatwardhan/agentic-joplin)
+
 Bundles the Joplin MCP server with four agent skills. One directory, valid for both Claude Code
 and Codex.
 

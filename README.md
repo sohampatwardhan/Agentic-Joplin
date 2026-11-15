@@ -1,6 +1,6 @@
 # Agentic-Joplin
 
-[![npm](https://img.shields.io/npm/v/agentic-joplin.svg)](https://www.npmjs.com/package/agentic-joplin) [![CI](https://github.com/sohampatwardhan/Agentic-Joplin/actions/workflows/ci.yml/badge.svg)](https://github.com/sohampatwardhan/Agentic-Joplin/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/sohampatwardhan/Agentic-Joplin/blob/main/LICENSE)
+[![npm](https://img.shields.io/npm/v/agentic-joplin.svg)](https://www.npmjs.com/package/agentic-joplin) [![skills.sh](https://skills.sh/b/sohampatwardhan/agentic-joplin)](https://skills.sh/sohampatwardhan/agentic-joplin) [![CI](https://github.com/sohampatwardhan/Agentic-Joplin/actions/workflows/ci.yml/badge.svg)](https://github.com/sohampatwardhan/Agentic-Joplin/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/sohampatwardhan/Agentic-Joplin/blob/main/LICENSE)
 
 Tooling that lets coding agents integrate with [Joplin](https://joplinapp.org), the open-source note-taking app.
 
@@ -66,7 +66,7 @@ Notes can be created in Markdown (default) or HTML via a `format` parameter. See
 `joplin-capturing-notes`, `joplin-searching-and-updating`, `joplin-organizing`). See
 [`packages/plugin/README.md`](packages/plugin/README.md) for install steps on each platform.
 
-To install only the four skills, without the plugin bundle, use the [`skills` CLI](https://github.com/vercel-labs/skills) (Node.js 22.20 or later). It records the source, so `npx skills update` keeps them current. The skills still need the Joplin MCP server above.
+The four skills are listed on [skills.sh](https://skills.sh/sohampatwardhan/agentic-joplin). To install only the four skills, without the plugin bundle, use the [`skills` CLI](https://github.com/vercel-labs/skills) (Node.js 22.20 or later). It records the source, so `npx skills update` keeps them current. The skills still need the Joplin MCP server above.
 
 ```bash
 # All four skills, globally
